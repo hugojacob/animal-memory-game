@@ -1,5 +1,8 @@
 # Animal Emoji Memory Game & Toddler Case (3D Printable)
 
+[![Open Cards in 3D Viewer](https://img.shields.io/badge/3D_Viewer-Memory_Cards-blue?logo=openscad)](https://hugojacob.github.io/openscad-viewer/?repo=hugojacob/animal-memory-game&file=scad/animal_memory_game.scad)
+[![Open Case in 3D Viewer](https://img.shields.io/badge/3D_Viewer-Toddler_Case-blue?logo=openscad)](https://hugojacob.github.io/openscad-viewer/?repo=hugojacob/animal-memory-game&file=scad/animal_memory_case.scad)
+
 A parametric, 3D-printable **Animal Emoji Memory Game** (15 matching pairs = 30 cards) with a matching **toddler-friendly vertical storage case**, designed in **OpenSCAD** and pre-configured for the **Bambu Lab P1S** (multi-color AMS or manual swap).
 
 ![Preview of all 15 animal memory cards](images/preview_cards.png)
