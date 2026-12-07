@@ -25,11 +25,14 @@ A compact vertical deck box (`65 × 76 × 57 mm` closed) engineered specifically
 ## Repository Structure
 
 ```text
+├── Makefile                            # Rebuild STLs, 3MF project, and 3D previews
 ├── animal_memory_game_P1S.3mf          # Ready-to-slice 2-plate Bambu Studio project
 ├── scad/
 │   ├── animal_memory_game.scad         # Parametric card generator (Customizer-ready)
 │   ├── noto_animal_glyphs.scad         # Embedded Google Noto Emoji vector outlines
 │   └── animal_memory_case.scad         # Parametric toddler-safe vertical card case
+├── scripts/
+│   └── build_3mf.py                    # Packages STLs into a 2-plate Bambu Studio .3mf
 ├── stl/
 │   ├── animal_memory_plate_15_black.stl
 │   ├── animal_memory_plate_15_white.stl
@@ -75,6 +78,17 @@ This toy was designed with 2-year-olds in mind, but **3D-printed toys require ex
 - **Hygiene & cleaning**: FDM 3D prints have microscopic layer lines that can trap dirt and moisture. Wipe clean with mild warm soapy water and dry thoroughly; do **not** put PLA/PETG prints in a dishwasher or boiling water (they will warp).
 
 ---
+
+## Building with Make
+
+You can regenerate the STLs, the 2-plate Bambu Studio `.3mf`, or 3D preview renders from the command line:
+
+```bash
+make help                                   # List all targets and variables
+make all                                    # Build card STLs, case STLs, and .3mf
+make 3mf                                    # Repackage existing STLs into .3mf
+make all EMOJI_STYLE=noto DETENT_DEPTH=0.6  # Custom build options
+```
 
 ## Customizing in OpenSCAD
 
