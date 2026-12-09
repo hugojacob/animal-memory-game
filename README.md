@@ -16,11 +16,11 @@ Each card measures **`50 × 50 × 2.0 mm`** (`5 × 5 × 0.2 cm`) with `4.5 mm` r
 Monkey face · Pig face · Cow face · Dog face · Duck · Crocodile · Cat face · Elephant · Giraffe · Rabbit face · Lion face · Shark *(Noto Emoji)* · Frog face · Front-facing baby chick · Turtle *(Noto Emoji)*
 
 ### 2. Toddler-Friendly Vertical Card Case (30-Card Capacity)
-A compact vertical deck box (`65 × 76 × 57 mm` closed) engineered specifically so a **2-year-old can open and close it independently**, while staying securely closed when carried in a bag or turned upside down:
+A compact vertical deck box (`65 × 84 × 57 mm` closed) engineered specifically so a **2-year-old can open and close it independently**, while staying securely closed when carried in a bag or turned upside down:
 - **Two-handed pull-to-open telescoping lid**: Natural bilateral motion for toddlers — chunky `16 mm` base grip pedestal + tactile horizontal grip grooves on both base and lid.
 - **Dual compliant spring-tab detents**: Integrated flush spring tongues on the lid click gently into matching grooves on the base (`18 mm` telescoping overlap). The detents sit stress-free when closed so PLA/PETG will not lose tension over time.
 - **Self-centering symmetric lid**: Works either way around (180° symmetric) with generous `1.2–1.4 mm` 45° lead-in chamfers.
-- **Easy vertical card access**: Cards stand vertically with ~`18 mm` exposed above the base rim, plus wide front/back finger scoops and generous interior wiggle room (`53 × 64 mm` cavity).
+- **Easy vertical card access**: Cards stand vertically with ~`18 mm` exposed above the base rim, plus wide front/back finger scoops and generous interior wiggle room (`53 × 72 mm` cavity — `12 mm` stack play for all 15 pairs / 30 cards).
 - **100% support-free** printing.
 
 ---

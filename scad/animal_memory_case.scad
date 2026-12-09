@@ -35,7 +35,8 @@ card_count      = 30;   // [10:2:40]
 /* [Fit & Detent Tuning (mm)] */
 // Extra clearance around cards so a 2-year-old can drop them in easily
 card_xy_play    = 3.0;  // [1.5:0.5:5.0]
-stack_play      = 4.0;  // [2.0:0.5:8.0]
+// Generous stack play (+12 mm = 0.4 mm/card) for Textured PEI & loose toddler stacking
+stack_play      = 12.0; // [4.0:1.0:20.0]
 // Sliding radial clearance between base sleeve and lid inner wall
 lid_clearance   = 0.40; // [0.25:0.05:0.60]
 // Snap-detent engagement depth (0.45 = light, 0.55 = toddler ideal, 0.70 = firm)
@@ -57,15 +58,15 @@ $fn = 48; // [24:8:96]
 // Derived Dimensions
 // ============================================================================
 inner_w   = card_width + card_xy_play;                    // 53.0 mm
-inner_d   = card_count * card_thickness + stack_play;     // 44.0 mm
+inner_d   = card_count * card_thickness + stack_play;     // 72.0 mm (30 cards + 12 mm play)
 sleeve_w  = inner_w + 2 * wall_t;                         // 57.8 mm
-sleeve_d  = inner_d + 2 * wall_t;                         // 48.8 mm
+sleeve_d  = inner_d + 2 * wall_t;                         // 76.8 mm
 
 lid_in_w  = sleeve_w + 2 * lid_clearance;                 // 58.6 mm
-lid_in_d  = sleeve_d + 2 * lid_clearance;                 // 49.6 mm
+lid_in_d  = sleeve_d + 2 * lid_clearance;                 // 77.6 mm
 
 outer_w   = lid_in_w + 2 * lid_wall_t;                    // 65.0 mm
-outer_d   = lid_in_d + 2 * lid_wall_t;                    // 56.0 mm
+outer_d   = lid_in_d + 2 * lid_wall_t;                    // 84.0 mm
 
 sleeve_h  = pedestal_h + sleeve_overlap;                  // 34.0 mm
 card_top  = floor_t + card_height;                        // 52.4 mm
